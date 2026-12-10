@@ -1,0 +1,10 @@
+# dsh-session-delete
+#
+# 只有一条 Host 行：注册 POST /dsh-session-delete/sessions（前端唯一入口），
+# 同时把删除引擎发布为 `ctx.sessionDelete`。
+# 前端那一半由 Web 运行时按同一份 package.json 的 dsh.client 加载（见 lib/client.js）。
+- insert:
+    - id: dsh-session-delete
+      name: dsh-session-delete
+      config:
+        quiesceTimeoutMs: 15000

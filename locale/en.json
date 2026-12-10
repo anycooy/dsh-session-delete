@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session delete (dsh-session-delete)",
+    "description": "Permanently deletes one Session from the sidebar context menu, live and with no leftovers. Right-click a Session → \"Delete session permanently\" → tick the no-undo box → Delete. Order of work: the archive flag is written first to block later model steps, the running Agent and its terminals are stopped, the Session is unloaded, then its own log directory under the persistence root is erased (after checking the Session id in the log's first row); finally the workspace entry, archive flag, projection checkpoint, scheduled deliveries aimed at it and the search index are cleared and re-checked. The sidebar row disappears immediately, with no page reload. Only the directory of the Session you picked inside this machine's sessions folder is touched. Deletion cannot be undone, and the conversation, tool results and attachment references go with it. Turning the plugin off removes the entries; deleted Sessions do not come back."
+  }
+}

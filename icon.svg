@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="mggdelete-bin" x1="18" y1="8" x2="18" y2="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F0715B"/>
+      <stop offset="1" stop-color="#D14A3A"/>
+    </linearGradient>
+  </defs>
+  <path d="M8.6 11.4H27.4" stroke="#3C4048" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M14.3 11.2V8.9C14.3 8.16 14.9 7.56 15.66 7.56H20.34C21.1 7.56 21.7 8.16 21.7 8.9V11.2" stroke="#3C4048" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M10.5 12.3L11.5 27.5C11.57 28.72 12.58 29.66 13.8 29.66H22.2C23.42 29.66 24.43 28.72 24.5 27.5L25.5 12.3H10.5Z" fill="url(#mggdelete-bin)" fill-opacity="0.16"/>
+  <path d="M10.5 12.3L11.5 27.5C11.57 28.72 12.58 29.66 13.8 29.66H22.2C23.42 29.66 24.43 28.72 24.5 27.5L25.5 12.3H10.5Z" stroke="#D14A3A" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M15.1 16.6V25.2" stroke="#D14A3A" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M20.9 16.6V25.2" stroke="#D14A3A" stroke-width="1.9" stroke-linecap="round"/>
+</svg>
